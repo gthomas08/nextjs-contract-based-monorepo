@@ -26,6 +26,9 @@ importers:
       '@ai-sdk/google':
         specifier: ^2.0.13
         version: 2.0.14(zod@4.1.8)
+      '@ai-sdk/openai':
+        specifier: ^2.0.13
+        version: 2.0.30(zod@4.1.8)
       '@hono/node-server':
         specifier: ^1.14.4
         version: 1.19.3(hono@4.9.7)
@@ -202,6 +205,12 @@ packages:
 
   '@ai-sdk/google@2.0.14':
     resolution: {integrity: sha512-OCBBkEUq1RNLkbJuD+ejqGsWDD0M5nRyuFWDchwylxy0J4HSsAiGNhutNYVTdnqmNw+r9LyZlkyZ1P4YfAfLdg==}
+    engines: {node: '>=18'}
+    peerDependencies:
+      zod: ^3.25.76 || ^4
+
+  '@ai-sdk/openai@2.0.30':
+    resolution: {integrity: sha512-a9Vf64OT2dWEFyEGv+OxtCs69B18BsuzInvuyUxVPczbIiBLqUCt3zcD/8EwqbTPJwsFNsL8/9nbVZFmwA1+2A==}
     engines: {node: '>=18'}
     peerDependencies:
       zod: ^3.25.76 || ^4
@@ -4322,6 +4331,12 @@ snapshots:
       zod: 4.1.8
 
   '@ai-sdk/google@2.0.14(zod@4.1.8)':
+    dependencies:
+      '@ai-sdk/provider': 2.0.0
+      '@ai-sdk/provider-utils': 3.0.9(zod@4.1.8)
+      zod: 4.1.8
+
+  '@ai-sdk/openai@2.0.30(zod@4.1.8)':
     dependencies:
       '@ai-sdk/provider': 2.0.0
       '@ai-sdk/provider-utils': 3.0.9(zod@4.1.8)
