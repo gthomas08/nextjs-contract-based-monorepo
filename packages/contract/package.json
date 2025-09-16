@@ -1,5 +1,5 @@
 {
-  "name": "@acme/contract",
+  "name": "@next-monorepo/contract",
   "version": "0.1.0",
   "private": true,
   "type": "module",

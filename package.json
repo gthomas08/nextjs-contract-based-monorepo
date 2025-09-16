@@ -1,5 +1,5 @@
 {
-  "name": "nextjs-contract-based-monorepo",
+  "name": "next-monorepo",
   "private": true,
   "type": "module",
   "workspaces": [
@@ -12,16 +12,16 @@
     "build": "pnpm -r build",
     "check-types": "pnpm -r check-types",
     "dev:native": "pnpm --filter native dev",
-    "dev:web": "pnpm --filter web dev",
-    "dev:server": "pnpm --filter server dev",
-    "db:push": "pnpm --filter server db:push",
-    "db:studio": "pnpm --filter server db:studio",
-    "db:generate": "pnpm --filter server db:generate",
-    "db:migrate": "pnpm --filter server db:migrate",
-    "db:start": "pnpm --filter server db:start",
-    "db:watch": "pnpm --filter server db:watch",
-    "db:stop": "pnpm --filter server db:stop",
-    "db:down": "pnpm --filter server db:down"
+    "dev:web": "pnpm --filter @next-monorepo/web dev",
+    "dev:server": "pnpm --filter @next-monorepo/server dev",
+    "db:push": "pnpm --filter @next-monorepo/server db:push",
+    "db:studio": "pnpm --filter @next-monorepo/server db:studio",
+    "db:generate": "pnpm --filter @next-monorepo/server db:generate",
+    "db:migrate": "pnpm --filter @next-monorepo/server db:migrate",
+    "db:start": "pnpm --filter @next-monorepo/server db:start",
+    "db:watch": "pnpm --filter @next-monorepo/server db:watch",
+    "db:stop": "pnpm --filter @next-monorepo/server db:stop",
+    "db:down": "pnpm --filter @next-monorepo/server db:down"
   },
   "dependencies": {},
   "devDependencies": {

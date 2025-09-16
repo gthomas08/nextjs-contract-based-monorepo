@@ -1,4 +1,4 @@
-# @acme/contract
+# @next-monorepo/contract
 
 A single source of truth for our oRPC API contract. It defines operations, input/output schemas, error semantics, and auth metadata, and is consumed by both server and web.
 
@@ -8,7 +8,7 @@ This package is a workspace dependency. In other packages:
 
 ```json
 {
-  "dependencies": { "@acme/contract": "workspace:*" }
+  "dependencies": { "@next-monorepo/contract": "workspace:*" }
 }
 ```
 
@@ -23,7 +23,7 @@ This package is a workspace dependency. In other packages:
 
 ```ts
 import { implement } from "@orpc/server";
-import { contract } from "@acme/contract";
+import { contract } from "@next-monorepo/contract";
 
 const os = implement(contract).$context<Context>();
 
@@ -40,7 +40,7 @@ Routers, validation, coercion, and error normalization are driven by the contrac
 import { createORPCClient } from "@orpc/client";
 import { RPCLink } from "@orpc/client/fetch";
 import type { ContractRouterClient } from "@orpc/contract";
-import type { Contract } from "@acme/contract";
+import type { Contract } from "@next-monorepo/contract";
 
 const link = new RPCLink({ url: `${SERVER_URL}/rpc` });
 export const client: ContractRouterClient<Contract> = createORPCClient(link);

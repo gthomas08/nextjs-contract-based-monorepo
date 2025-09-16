@@ -1,4 +1,4 @@
-import { contract } from "@acme/contract";
+import { contract } from "@next-monorepo/contract";
 import type { RouterClient } from "@orpc/server";
 import { implement, ORPCError } from "@orpc/server";
 import { eq } from "drizzle-orm";
