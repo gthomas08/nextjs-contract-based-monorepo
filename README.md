@@ -126,7 +126,7 @@ Husky + lint-staged automatically run formatting on commits.
 
 ## Acknowledgements
 
-This project was bootstrapped with [Better-T-Stack](https://github.com/AmanVarshney01/create-better-t-stack).
+This project was initially bootstrapped with [Better-T-Stack](https://github.com/AmanVarshney01/create-better-t-stack).
 
 ## Getting Started
 
